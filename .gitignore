@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+*.swp
+*.swo
+
+# Logs & temp
+*.log
+*.tmp
+
+# Local environment / secrets (never commit)
+.env
+.env.*
+
+# Vercel
+.vercel/
+
+# Claude Code local settings
+.claude/settings.local.json
